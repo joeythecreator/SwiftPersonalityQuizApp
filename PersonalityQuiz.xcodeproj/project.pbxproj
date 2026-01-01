@@ -3,7 +3,7 @@
 	archiveVersion = 1;
 	classes = {
 	};
-	objectVersion = 77;
+	objectVersion = 90;
 	objects = {
 
 /* Begin PBXContainerItemProxy section */
@@ -63,24 +63,18 @@
 /* Begin PBXFrameworksBuildPhase section */
 		7CBB5FAA2ED11C3800CC75DC /* Frameworks */ = {
 			isa = PBXFrameworksBuildPhase;
-			buildActionMask = 2147483647;
 			files = (
 			);
-			runOnlyForDeploymentPostprocessing = 0;
 		};
 		7CBB5FC02ED11C3900CC75DC /* Frameworks */ = {
 			isa = PBXFrameworksBuildPhase;
-			buildActionMask = 2147483647;
 			files = (
 			);
-			runOnlyForDeploymentPostprocessing = 0;
 		};
 		7CBB5FCA2ED11C3900CC75DC /* Frameworks */ = {
 			isa = PBXFrameworksBuildPhase;
-			buildActionMask = 2147483647;
 			files = (
 			);
-			runOnlyForDeploymentPostprocessing = 0;
 		};
 /* End PBXFrameworksBuildPhase section */
 
@@ -118,14 +112,10 @@
 			);
 			buildRules = (
 			);
-			dependencies = (
-			);
 			fileSystemSynchronizedGroups = (
 				7CBB5FAF2ED11C3800CC75DC /* PersonalityQuiz */,
 			);
 			name = PersonalityQuiz;
-			packageProductDependencies = (
-			);
 			productName = PersonalityQuiz;
 			productReference = 7CBB5FAD2ED11C3800CC75DC /* PersonalityQuiz.app */;
 			productType = "com.apple.product-type.application";
@@ -147,8 +137,6 @@
 				7CBB5FC62ED11C3900CC75DC /* PersonalityQuizTests */,
 			);
 			name = PersonalityQuizTests;
-			packageProductDependencies = (
-			);
 			productName = PersonalityQuizTests;
 			productReference = 7CBB5FC32ED11C3900CC75DC /* PersonalityQuizTests.xctest */;
 			productType = "com.apple.product-type.bundle.unit-test";
@@ -170,8 +158,6 @@
 				7CBB5FD02ED11C3900CC75DC /* PersonalityQuizUITests */,
 			);
 			name = PersonalityQuizUITests;
-			packageProductDependencies = (
-			);
 			productName = PersonalityQuizUITests;
 			productReference = 7CBB5FCD2ED11C3900CC75DC /* PersonalityQuizUITests.xctest */;
 			productType = "com.apple.product-type.bundle.ui-testing";
@@ -184,7 +170,8 @@
 			attributes = {
 				BuildIndependentTargetsInParallel = 1;
 				LastSwiftUpdateCheck = 2610;
-				LastUpgradeCheck = 2610;
+				LastUpgradeCheck = 2620;
+				ORGANIZATIONNAME = "Rutgers Universtiy Newark Joseph Ocasio";
 				TargetAttributes = {
 					7CBB5FAC2ED11C3800CC75DC = {
 						CreatedOnToolsVersion = 26.1.1;
@@ -208,7 +195,7 @@
 			);
 			mainGroup = 7CBB5FA42ED11C3800CC75DC;
 			minimizedProjectReferenceProxies = 1;
-			preferredProjectObjectVersion = 77;
+			preferredProjectObjectVersion = 90;
 			productRefGroup = 7CBB5FAE2ED11C3800CC75DC /* Products */;
 			projectDirPath = "";
 			projectRoot = "";
@@ -223,48 +210,36 @@
 /* Begin PBXResourcesBuildPhase section */
 		7CBB5FAB2ED11C3800CC75DC /* Resources */ = {
 			isa = PBXResourcesBuildPhase;
-			buildActionMask = 2147483647;
 			files = (
 			);
-			runOnlyForDeploymentPostprocessing = 0;
 		};
 		7CBB5FC12ED11C3900CC75DC /* Resources */ = {
 			isa = PBXResourcesBuildPhase;
-			buildActionMask = 2147483647;
 			files = (
 			);
-			runOnlyForDeploymentPostprocessing = 0;
 		};
 		7CBB5FCB2ED11C3900CC75DC /* Resources */ = {
 			isa = PBXResourcesBuildPhase;
-			buildActionMask = 2147483647;
 			files = (
 			);
-			runOnlyForDeploymentPostprocessing = 0;
 		};
 /* End PBXResourcesBuildPhase section */
 
 /* Begin PBXSourcesBuildPhase section */
 		7CBB5FA92ED11C3800CC75DC /* Sources */ = {
 			isa = PBXSourcesBuildPhase;
-			buildActionMask = 2147483647;
 			files = (
 			);
-			runOnlyForDeploymentPostprocessing = 0;
 		};
 		7CBB5FBF2ED11C3900CC75DC /* Sources */ = {
 			isa = PBXSourcesBuildPhase;
-			buildActionMask = 2147483647;
 			files = (
 			);
-			runOnlyForDeploymentPostprocessing = 0;
 		};
 		7CBB5FC92ED11C3900CC75DC /* Sources */ = {
 			isa = PBXSourcesBuildPhase;
-			buildActionMask = 2147483647;
 			files = (
 			);
-			runOnlyForDeploymentPostprocessing = 0;
 		};
 /* End PBXSourcesBuildPhase section */
 
@@ -282,13 +257,14 @@
 /* End PBXTargetDependency section */
 
 /* Begin XCBuildConfiguration section */
-		7CBB5FD72ED11C3900CC75DC /* Debug */ = {
+		7CBB5FD72ED11C3900CC75DC /* Debug configuration for PBXNativeTarget "PersonalityQuiz" */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 432NWMWMA6;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_FILE = PersonalityQuiz/Info.plist;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
@@ -313,13 +289,14 @@
 			};
 			name = Debug;
 		};
-		7CBB5FD82ED11C3900CC75DC /* Release */ = {
+		7CBB5FD82ED11C3900CC75DC /* Release configuration for PBXNativeTarget "PersonalityQuiz" */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 432NWMWMA6;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_FILE = PersonalityQuiz/Info.plist;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
@@ -344,7 +321,7 @@
 			};
 			name = Release;
 		};
-		7CBB5FD92ED11C3900CC75DC /* Debug */ = {
+		7CBB5FD92ED11C3900CC75DC /* Debug configuration for PBXProject "PersonalityQuiz" */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
 				ALWAYS_SEARCH_USER_PATHS = NO;
@@ -402,12 +379,13 @@
 				MTL_FAST_MATH = YES;
 				ONLY_ACTIVE_ARCH = YES;
 				SDKROOT = iphoneos;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
 				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
 				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
 			};
 			name = Debug;
 		};
-		7CBB5FDA2ED11C3900CC75DC /* Release */ = {
+		7CBB5FDA2ED11C3900CC75DC /* Release configuration for PBXProject "PersonalityQuiz" */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
 				ALWAYS_SEARCH_USER_PATHS = NO;
@@ -458,12 +436,13 @@
 				MTL_ENABLE_DEBUG_INFO = NO;
 				MTL_FAST_MATH = YES;
 				SDKROOT = iphoneos;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
 				SWIFT_COMPILATION_MODE = wholemodule;
 				VALIDATE_PRODUCT = YES;
 			};
 			name = Release;
 		};
-		7CBB5FDC2ED11C3900CC75DC /* Debug */ = {
+		7CBB5FDC2ED11C3900CC75DC /* Debug configuration for PBXNativeTarget "PersonalityQuizTests" */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
 				BUNDLE_LOADER = "$(TEST_HOST)";
@@ -484,7 +463,7 @@
 			};
 			name = Debug;
 		};
-		7CBB5FDD2ED11C3900CC75DC /* Release */ = {
+		7CBB5FDD2ED11C3900CC75DC /* Release configuration for PBXNativeTarget "PersonalityQuizTests" */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
 				BUNDLE_LOADER = "$(TEST_HOST)";
@@ -505,7 +484,7 @@
 			};
 			name = Release;
 		};
-		7CBB5FDF2ED11C3900CC75DC /* Debug */ = {
+		7CBB5FDF2ED11C3900CC75DC /* Debug configuration for PBXNativeTarget "PersonalityQuizUITests" */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
 				CODE_SIGN_STYLE = Automatic;
@@ -524,7 +503,7 @@
 			};
 			name = Debug;
 		};
-		7CBB5FE02ED11C3900CC75DC /* Release */ = {
+		7CBB5FE02ED11C3900CC75DC /* Release configuration for PBXNativeTarget "PersonalityQuizUITests" */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
 				CODE_SIGN_STYLE = Automatic;
@@ -549,37 +528,33 @@
 		7CBB5FA82ED11C3800CC75DC /* Build configuration list for PBXProject "PersonalityQuiz" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
-				7CBB5FD92ED11C3900CC75DC /* Debug */,
-				7CBB5FDA2ED11C3900CC75DC /* Release */,
+				7CBB5FD92ED11C3900CC75DC /* Debug configuration for PBXProject "PersonalityQuiz" */,
+				7CBB5FDA2ED11C3900CC75DC /* Release configuration for PBXProject "PersonalityQuiz" */,
 			);
-			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
 		};
 		7CBB5FD62ED11C3900CC75DC /* Build configuration list for PBXNativeTarget "PersonalityQuiz" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
-				7CBB5FD72ED11C3900CC75DC /* Debug */,
-				7CBB5FD82ED11C3900CC75DC /* Release */,
+				7CBB5FD72ED11C3900CC75DC /* Debug configuration for PBXNativeTarget "PersonalityQuiz" */,
+				7CBB5FD82ED11C3900CC75DC /* Release configuration for PBXNativeTarget "PersonalityQuiz" */,
 			);
-			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
 		};
 		7CBB5FDB2ED11C3900CC75DC /* Build configuration list for PBXNativeTarget "PersonalityQuizTests" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
-				7CBB5FDC2ED11C3900CC75DC /* Debug */,
-				7CBB5FDD2ED11C3900CC75DC /* Release */,
+				7CBB5FDC2ED11C3900CC75DC /* Debug configuration for PBXNativeTarget "PersonalityQuizTests" */,
+				7CBB5FDD2ED11C3900CC75DC /* Release configuration for PBXNativeTarget "PersonalityQuizTests" */,
 			);
-			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
 		};
 		7CBB5FDE2ED11C3900CC75DC /* Build configuration list for PBXNativeTarget "PersonalityQuizUITests" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
-				7CBB5FDF2ED11C3900CC75DC /* Debug */,
-				7CBB5FE02ED11C3900CC75DC /* Release */,
+				7CBB5FDF2ED11C3900CC75DC /* Debug configuration for PBXNativeTarget "PersonalityQuizUITests" */,
+				7CBB5FE02ED11C3900CC75DC /* Release configuration for PBXNativeTarget "PersonalityQuizUITests" */,
 			);
-			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
 		};
 /* End XCConfigurationList section */
